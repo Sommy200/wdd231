@@ -238,3 +238,200 @@ footer p {
     background-color: #e07A5F;
     color: #111;
 }
+
+.area-overview {
+    margin: 0 10px 1.5rem 10px;
+    padding: 1.25rem;
+    background-color: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
+
+.area-overview h2,
+.discover-section h2 {
+    color: #3D405b;
+    margin-top: 0;
+}
+
+.demographics-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.demo-box {
+    background-color: #fff;
+    padding: 1rem;
+    border-left: 4px solid #3D405b;
+    border-radius: 6px;
+    border-top: 1px solid #e5e5e5;
+    border-right: 1px solid #e5e5e5;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+.demo-box h3 {
+    margin: 0 0 0.4rem 0;
+    color: #3D405b;
+    font-size: 1.05rem;
+}
+
+.discover-section {
+    padding: 0 10px 2rem 10px;
+}
+
+.discover-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+    margin-top: 1rem;
+}
+
+.discover-card {
+    background-color: #fff;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+.discover-card h2 {
+    margin: 0;
+    font-size: 1.2rem;
+    color: #3D405b;
+}
+
+.discover-card figure {
+    margin: 0;
+    text-align: center;
+}
+
+.discover-card figure img {
+    width: 100%;
+    max-width: 300px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.discover-card address {
+    font-style: normal;
+    font-size: 0.9rem;
+    color: #444;
+    background-color: #f4f4f4;
+    padding: 0.5rem 0.65rem;
+    border-radius: 4px;
+}
+
+.discover-card p {
+    margin: 0;
+    line-height: 1.5;
+    flex-grow: 1;
+}
+
+.learn-more-btn {
+    align-self: flex-start;
+    background-color: #3D405b;
+    color: #fff;
+    border: none;
+    padding: 0.6rem 1.1rem;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.learn-more-btn:hover,
+.learn-more-btn:focus {
+    background-color: #26283b;
+}
+
+/* Visit Message Banner */
+.visit-banner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    margin: 0 10px 1.25rem 10px;
+    padding: 0.85rem 1rem;
+    background-color: #eef2f7;
+    border-left: 5px solid #3D405b;
+    border-radius: 6px;
+    color: #222;
+}
+
+.visit-banner p {
+    margin: 0;
+    font-weight: 600;
+}
+
+.close-banner-btn {
+    background: transparent;
+    border: 1px solid #3D405b;
+    color: #3D405b;
+    border-radius: 4px;
+    width: 28px;
+    height: 28px;
+    font-size: 1.1rem;
+    line-height: 1;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+/* Named Grid Areas on Each Card */
+.card-title {
+    grid-area: title;
+}
+
+.card-figure {
+    grid-area: image;
+}
+
+.card-address {
+    grid-area: address;
+}
+
+.card-desc {
+    grid-area: desc;
+}
+
+.card-action {
+    grid-area: action;
+}
+
+.discover-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+    margin-top: 1rem;
+}
+
+/* Small Screen Card Layout (320px - 640px) */
+@media only screen and (min-width: 320px) and (max-width: 640px) {
+    .discover-card {
+        display: grid;
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "title"
+            "image"
+            "address"
+            "desc"
+            "action";
+        gap: 0.75rem;
+        background-color: #fff;
+        border: 1px solid #ccc;
+        border-radius: 8px;
+        padding: 1rem;
+        box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+    }
+
+    .discover-card figure img {
+        width: 100%;
+        max-width: 300px;
+        height: 200px;
+        object-fit: cover;
+        border-radius: 6px;
+    }
+}

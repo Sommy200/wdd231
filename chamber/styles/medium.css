@@ -1,0 +1,45 @@
+@media only screen and (min-width: 641px) and (max-width: 1024px) {
+    .demographics-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .discover-grid {
+        grid-template-columns: 1fr;
+        gap: 1.25rem;
+    }
+
+    .discover-card {
+        display: grid;
+        grid-template-columns: 300px 1fr;
+        grid-template-areas:
+            "title address"
+            "image desc"
+            "image action";
+        align-items: start;
+        gap: 0.75rem 1.25rem;
+        background-color: #fff;
+        border: 1px solid #ccc;
+        border-radius: 8px;
+        padding: 1.15rem;
+        box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+    }
+
+    .discover-card figure {
+        margin: 0;
+        overflow: hidden;
+        border-radius: 6px;
+    }
+
+    .discover-card figure img {
+        display: block;
+        width: 300px;
+        height: 200px;
+        object-fit: cover;
+        transition: transform 0.3s ease, filter 0.3s ease;
+    }
+
+    .discover-card figure img:hover {
+        transform: scale(1.05);
+        filter: brightness(1.06) contrast(1.05);
+    }
+}
