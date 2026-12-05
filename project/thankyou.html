@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Submission Received | SOMBOOKS</title>
+    <meta name="description" content="Confirmation page showing your submitted SOMBOOKS message details.">
+    <meta name="author" content="Somtochukwu Unachukwu">
+
+    <link rel="icon" href="images/sombookfav.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Source+Sans+3:wght@400;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/base.css">
+    <link rel="stylesheet" href="styles/pages.css">
+    <script type="module" src="scripts/main.js"></script>
+</head>
+
+<body data-page="thankyou">
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header class="site-header">
+        <div class="header-top">
+            <a class="brand-link" href="index.html">
+                <img src="images/sombook-logo.png" alt="SOMBOOKS emblem" width="36" height="36">
+                <span>SOMBOOKS</span>
+            </a>
+            <button id="menu-toggle" class="hamburger" type="button" aria-label="Toggle navigation menu"
+                aria-expanded="false" aria-controls="primary-nav">
+                <span aria-hidden="true">&#9776;</span>
+            </button>
+        </div>
+        <nav id="primary-nav" class="primary-nav" aria-label="Main navigation">
+            <ul>
+                <li><a href="index.html" data-nav="home">Home</a></li>
+                <li><a href="books.html" data-nav="books">Books &amp; Resources</a></li>
+                <li><a href="connect.html" data-nav="connect">Connect</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main-content" class="container">
+        <h1>Message Received</h1>
+
+        <section class="panel" aria-labelledby="summary-heading">
+            <h2 id="summary-heading" class="panel-header">Submitted Details</h2>
+            <div class="panel-body">
+                <p>Thank you for reaching out to SOMBOOKS. Here is a summary of the details submitted:</p>
+                <dl id="form-summary" class="summary-list"></dl>
+                <div class="action-row">
+                    <a class="btn btn-primary" href="index.html">Return Home</a>
+                    <a class="btn btn-secondary" href="connect.html">Send Another Note</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <div class="social-row" aria-label="Social media links">
+                <a href="https://www.youtube.com" target="_blank" rel="noopener noreferrer"
+                    aria-label="SOMBOOKS on YouTube">YT</a>
+                <a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer"
+                    aria-label="SOMBOOKS on Facebook">FB</a>
+                <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer"
+                    aria-label="SOMBOOKS on Instagram">IG</a>
+            </div>
+            <p>&copy; <span id="copyright-year">2026</span> SOMBOOKS &bull; Christian Literature &amp; Self-Publishing
+                &bull; <a href="books.html#attributions">Attributions</a></p>
+            <p id="last-modified" class="meta-line"></p>
+        </div>
+    </footer>
+</body>
+
+</html>
