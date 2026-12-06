@@ -31,7 +31,7 @@
             "theme": "Prayer & Devotion",
             "summary": "A 30-day devotional companion designed to build steady morning prayer and reflection habits.",
             "channelOrAccess": "Reader Study Edition",
-            "image": "images/guide-morning-watch.webp",
+            "image": "images/morning_devotional.jpg",
             "alt": "Devotional cover for Morning Watch"
         },
         {
@@ -64,7 +64,7 @@
             "theme": "Spiritual Growth",
             "summary": "Guided reflection questions and scripture prompts for personal study or small group discussion.",
             "channelOrAccess": "Study Series",
-            "image": "images/guide-renewed-mind.webp",
+            "image": "images/renewed_mind.jpg",
             "alt": "Study workbook cover for Renewed Mind"
         },
         {
@@ -75,7 +75,7 @@
             "theme": "Peace & Comfort",
             "summary": "Offers calm, scripture-rooted reflections for readers navigating grief, change, or uncertainty.",
             "channelOrAccess": "SOMBOOKS Catalog",
-            "image": "images/book-light-valley.webp",
+            "image": "images/light.jpg",
             "alt": "Book cover graphic for Light in the Valley"
         },
         {
@@ -108,7 +108,7 @@
             "theme": "Purpose & Calling",
             "summary": "Connects Christian faith with honest work, leadership, and faithful stewardship in daily life.",
             "channelOrAccess": "SOMBOOKS Catalog",
-            "image": "images/book-steward.webp",
+            "image": "images/steward.jpg",
             "alt": "Book cover graphic for Called to Steward"
         },
         {
@@ -141,7 +141,7 @@
             "theme": "Faith & Endurance",
             "summary": "Practical biblical steps for replacing anxiety and fear with steady trust in God.",
             "channelOrAccess": "SOMBOOKS Catalog",
-            "image": "images/book-overcoming-fear.webp",
+            "image": "images/overcome.jpg",
             "alt": "Book cover graphic for Overcoming Fear With Truth"
         },
         {
