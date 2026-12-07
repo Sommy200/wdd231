@@ -13,7 +13,7 @@ function filterItems(items, activeFilter, savedIds) {
 
 function buildCardMarkup(item, isSaved) {
     const selarActionMarkup = item.selarUrl
-        ? `<a href="${item.selarUrl}" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Get on Selar</a>`
+        ? `<a href="${item.selarUrl}" target="_blank" rel="noopener noreferrer" class="sb-btn sb-btn-secondary">Get on Selar</a>`
         : "";
 
     return `

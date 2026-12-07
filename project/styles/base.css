@@ -279,7 +279,11 @@ h1 {
     background-color: rgba(21, 30, 42, 0.7);
 }
 
-.modal-header {
+.sb-modal-box {
+    display: block;
+}
+
+.sb-modal-top {
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -288,7 +292,7 @@ h1 {
     background-color: var(--color-primary);
 }
 
-.modal-header h2 {
+.sb-modal-top h2 {
     color: var(--color-text-inverse);
     font-size: 1.2rem;
     margin: 0;
@@ -311,7 +315,7 @@ h1 {
     background-color: var(--color-accent);
 }
 
-.modal-body {
+.sb-modal-copy {
     padding: 1.15rem;
 }
 

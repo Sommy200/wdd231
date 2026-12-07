@@ -41,7 +41,7 @@ export function openItemModal(item, isSaved, onToggleSave, triggerEl) {
     titleEl.textContent = item.title;
 
     const modalSelarLink = item.selarUrl
-        ? `<a href="${item.selarUrl}" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Open on Selar</a>`
+        ? `<a href="${item.selarUrl}" target="_blank" rel="noopener noreferrer" class="sb-btn sb-btn-secondary">Open on Selar</a>`
         : "";
 
     bodyEl.innerHTML = `

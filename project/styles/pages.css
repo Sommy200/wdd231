@@ -87,8 +87,6 @@
     margin-bottom: 0.4rem;
 }
 
-
-
 .resource-meta {
     margin: 0 0 0.5rem;
     font-size: 0.9rem;
@@ -120,7 +118,7 @@
     max-width: 680px;
 }
 
-.form-group {
+.sb-field-group {
     display: flex;
     flex-direction: column;
     gap: 0.35rem;
@@ -129,16 +127,16 @@
     border: none;
 }
 
-.form-group label,
-.form-group legend {
+.sb-field-group label,
+.sb-field-group legend {
     font-weight: 700;
     color: var(--color-primary);
 }
 
-.form-group input[type="text"],
-.form-group input[type="email"],
-.form-group select,
-.form-group textarea {
+.sb-field-group input[type="text"],
+.sb-field-group input[type="email"],
+.sb-field-group select,
+.sb-field-group textarea {
     width: 100%;
     padding: 0.65rem 0.75rem;
     border: 1px solid #6F7882;
