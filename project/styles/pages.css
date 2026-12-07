@@ -25,7 +25,7 @@
     margin-bottom: 1rem;
 }
 
-.filter-btn {
+.filter-sb-btn {
     min-height: 40px;
     padding: 0.45rem 0.9rem;
     border: 2px solid var(--color-primary);
@@ -38,12 +38,12 @@
     cursor: pointer;
 }
 
-.filter-btn:hover,
-.filter-btn:focus-visible {
+.filter-sb-btn:hover,
+.filter-sb-btn:focus-visible {
     background-color: #DCD6C8;
 }
 
-.filter-btn[aria-pressed="true"] {
+.filter-sb-btn[aria-pressed="true"] {
     background-color: var(--color-primary);
     color: var(--color-text-inverse);
 }

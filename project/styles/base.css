@@ -74,7 +74,7 @@ a:focus-visible {
     top: 1rem;
 }
 
-.container {
+.sb-container {
     width: 100%;
     max-width: 1120px;
     margin: 0 auto;
@@ -214,7 +214,7 @@ h1 {
     margin-top: 1.1rem;
 }
 
-.btn {
+.sb-btn {
     display: inline-flex;
     align-items: center;
     justify-content: center;
@@ -230,36 +230,36 @@ h1 {
     transition: background-color 0.2s ease, color 0.2s ease;
 }
 
-.btn-primary {
+.sb-sb-btn-primary {
     background-color: var(--color-accent);
     color: var(--color-text-inverse);
 }
 
-.btn-primary:hover,
-.btn-primary:focus-visible {
+.sb-sb-btn-primary:hover,
+.sb-sb-btn-primary:focus-visible {
     background-color: var(--color-primary);
     color: var(--color-text-inverse);
 }
 
-.btn-secondary {
+.sb-sb-btn-secondary {
     background-color: var(--color-primary);
     color: var(--color-text-inverse);
 }
 
-.btn-secondary:hover,
-.btn-secondary:focus-visible {
+.sb-sb-btn-secondary:hover,
+.sb-sb-btn-secondary:focus-visible {
     background-color: var(--color-accent);
     color: var(--color-text-inverse);
 }
 
-.btn-outline {
+.sb-sb-btn-outline {
     background-color: var(--color-surface);
     color: var(--color-primary);
     border-color: var(--color-primary);
 }
 
-.btn-outline:hover,
-.btn-outline:focus-visible {
+.sb-sb-btn-outline:hover,
+.sb-sb-btn-outline:focus-visible {
     background-color: var(--color-primary);
     color: var(--color-text-inverse);
 }
@@ -322,7 +322,7 @@ h1 {
     margin-bottom: 0.85rem;
 }
 
-.badge {
+.sb-badge {
     display: inline-block;
     padding: 0.2rem 0.6rem;
     border-radius: var(--radius-sm);
