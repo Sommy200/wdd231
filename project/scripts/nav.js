@@ -12,7 +12,7 @@ export function initNavigation() {
         });
     }
 
-    const navLinks = document.querySelectorAll(".primary-nav a[data-nav]");
+    const navLinks = document.querySelectorAll(".site-menu a[data-nav]");
     navLinks.forEach((link) => {
         const isCurrent = link.dataset.nav === currentPage;
         link.classList.toggle("is-current", isCurrent);

@@ -23,7 +23,7 @@ export function renderFormSummary(containerSelector = "#form-summary") {
             hasAnyValue = true;
 
             const row = document.createElement("div");
-            row.className = "summary-row";
+            row.className = "summary-item";
 
             const dt = document.createElement("dt");
             dt.textContent = label;

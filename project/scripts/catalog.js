@@ -13,11 +13,11 @@ function filterItems(items, activeFilter, savedIds) {
 
 function buildCardMarkup(item, isSaved) {
     const selarActionMarkup = item.selarUrl
-        ? `<a href="${item.selarUrl}" target="_blank" rel="noopener noreferrer" class="sb-btn sb-btn-secondary">Get on Selar</a>`
+        ? `<a href="${item.selarUrl}" target="_blank" rel="noopener noreferrer" class="action-link action-link-secondary">Get on Selar</a>`
         : "";
 
     return `
-        <article class="resource-card" data-id="${item.id}">
+        <article class="resource-item" data-id="${item.id}">
             <img
                 src="${item.image}"
                 alt="${item.alt}"
@@ -32,14 +32,14 @@ function buildCardMarkup(item, isSaved) {
                 <p class="resource-meta">Theme: ${item.theme} &bull; ${item.channelOrAccess}</p>
                 <p class="resource-summary">${item.summary}</p>
             </div>
-            <div class="card-actions">
-                <button type="button" class="sb-btn sb-btn-primary details-btn" data-id="${item.id}">
+            <div class="item-actions">
+                <button type="button" class="action-link action-link-primary details-button" data-id="${item.id}">
                     Details
                 </button>
                 ${selarActionMarkup}
                 <button
                     type="button"
-                    class="sb-btn sb-btn-outline save-btn"
+                    class="action-link action-link-outline save-button"
                     data-id="${item.id}"
                     aria-pressed="${String(isSaved)}"
                 >
@@ -61,7 +61,7 @@ export function renderCatalog({ items, gridSelector, statusSelector, limit = nul
     let activeFilter = persistFilter ? getSavedFilter("all") : "all";
     let savedIds = getSavedIds();
 
-    const filterButtons = document.querySelectorAll(".filter-sb-btn[data-filter]");
+    const filterButtons = document.querySelectorAll(".filter-chip[data-filter]");
 
     const syncFilterButtons = () => {
         filterButtons.forEach((btn) => {
@@ -102,7 +102,7 @@ export function renderCatalog({ items, gridSelector, statusSelector, limit = nul
     });
 
     gridEl.addEventListener("click", (event) => {
-        const detailsBtn = event.target.closest(".details-btn");
+        const detailsBtn = event.target.closest(".details-button");
         if (detailsBtn) {
             const item = items.find((entry) => entry.id === detailsBtn.dataset.id);
             if (item) {
@@ -120,7 +120,7 @@ export function renderCatalog({ items, gridSelector, statusSelector, limit = nul
             return;
         }
 
-        const saveBtn = event.target.closest(".save-btn");
+        const saveBtn = event.target.closest(".save-button");
         if (saveBtn) {
             toggleSavedId(saveBtn.dataset.id);
             draw();

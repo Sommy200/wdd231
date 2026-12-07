@@ -41,29 +41,29 @@ export function openItemModal(item, isSaved, onToggleSave, triggerEl) {
     titleEl.textContent = item.title;
 
     const modalSelarLink = item.selarUrl
-        ? `<a href="${item.selarUrl}" target="_blank" rel="noopener noreferrer" class="sb-btn sb-btn-secondary">Open on Selar</a>`
+        ? `<a href="${item.selarUrl}" target="_blank" rel="noopener noreferrer" class="action-link action-link-secondary">Open on Selar</a>`
         : "";
 
     bodyEl.innerHTML = `
         <img src="${item.image}" alt="${item.alt}" class="resource-thumb" width="480" height="300" loading="lazy">
-        <div class="modal-meta">
-            <span class="sb-badge">${item.category}</span>
-            <span class="sb-badge">${item.format}</span>
-            <span class="sb-badge">${item.theme}</span>
-            <span class="sb-badge">${item.channelOrAccess}</span>
+        <div class="dialog-meta">
+            <span class="tag-chip">${item.category}</span>
+            <span class="tag-chip">${item.format}</span>
+            <span class="tag-chip">${item.theme}</span>
+            <span class="tag-chip">${item.channelOrAccess}</span>
         </div>
         <p>${item.summary}</p>
-        <div class="action-row">
-            <button type="button" id="modal-save-btn" class="sb-btn sb-btn-primary">
+        <div class="action-group">
+            <button type="button" id="modal-save-button" class="action-link action-link-primary">
                 ${isSaved ? "Remove from Saved" : "Save Resource"}
             </button>
             ${modalSelarLink}
-            <button type="button" id="modal-done-btn" class="sb-btn sb-btn-outline">Close</button>
+            <button type="button" id="modal-done-button" class="action-link action-link-outline">Close</button>
         </div>
     `;
 
-    const saveBtn = bodyEl.querySelector("#modal-save-btn");
-    const doneBtn = bodyEl.querySelector("#modal-done-btn");
+    const saveBtn = bodyEl.querySelector("#modal-save-button");
+    const doneBtn = bodyEl.querySelector("#modal-done-button");
 
     if (saveBtn && typeof onToggleSave === "function") {
         saveBtn.addEventListener("click", () => {

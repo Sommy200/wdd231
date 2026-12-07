@@ -42,7 +42,7 @@
                 <span aria-hidden="true">&#9776;</span>
             </button>
         </div>
-        <nav id="primary-nav" class="primary-nav" aria-label="Main navigation">
+        <nav id="primary-nav" class="site-menu" aria-label="Main navigation">
             <ul>
                 <li><a href="index.html" data-nav="home">Home</a></li>
                 <li><a href="books.html" data-nav="books">Books &amp; Resources</a></li>
@@ -51,51 +51,51 @@
         </nav>
     </header>
 
-    <main id="main-content" class="sb-container">
+    <main id="main-content" class="page-wrap">
         <h1>Books &amp; Resources</h1>
 
-        <section class="panel" aria-labelledby="catalog-heading">
-            <h2 id="catalog-heading" class="panel-header">Published Catalog &amp; Spiritual Resources</h2>
-            <div class="panel-body">
+        <section class="info-box" aria-labelledby="catalog-heading">
+            <h2 id="catalog-heading" class="info-box-title">Published Catalog &amp; Spiritual Resources</h2>
+            <div class="info-box-body">
                 <div class="filter-bar" role="group" aria-label="Filter resources by category">
-                    <button type="button" class="filter-sb-btn" data-filter="all" aria-pressed="true">All</button>
-                    <button type="button" class="filter-sb-btn" data-filter="Book" aria-pressed="false">Books</button>
-                    <button type="button" class="filter-sb-btn" data-filter="Guide" aria-pressed="false">Study &amp;
+                    <button type="button" class="filter-chip" data-filter="all" aria-pressed="true">All</button>
+                    <button type="button" class="filter-chip" data-filter="Book" aria-pressed="false">Books</button>
+                    <button type="button" class="filter-chip" data-filter="Guide" aria-pressed="false">Study &amp;
                         Devotionals</button>
-                    <button type="button" class="filter-sb-btn" data-filter="Media" aria-pressed="false">YouTube &amp;
+                    <button type="button" class="filter-chip" data-filter="Media" aria-pressed="false">YouTube &amp;
                         Social</button>
-                    <button type="button" class="filter-sb-btn" data-filter="saved" aria-pressed="false">Saved
+                    <button type="button" class="filter-chip" data-filter="saved" aria-pressed="false">Saved
                         Only</button>
                 </div>
 
-                <p id="catalog-status" class="status-text" aria-live="polite"></p>
-                <div id="books-grid" class="card-grid"></div>
+                <p id="catalog-status" class="status-message" aria-live="polite"></p>
+                <div id="books-grid" class="resource-layout"></div>
             </div>
         </section>
 
-        <section id="attributions" class="panel section-gap" aria-labelledby="attr-heading">
-            <h2 id="attr-heading" class="panel-header">Attributions</h2>
-            <div class="panel-body">
+        <section id="attributions" class="info-box section-gap" aria-labelledby="attr-heading">
+            <h2 id="attr-heading" class="info-box-title">Attributions</h2>
+            <div class="info-box-body">
                 <p>8 items in this collection are from my original book and media descriptions. the remaining 8 items
                     are fictional and generated using AI. <code> </code> </p>
             </div>
         </section>
     </main>
 
-    <dialog id="item-modal" class="item-modal" aria-labelledby="modal-title">
-        <div class="sb-modal-box">
-            <div class="sb-modal-top">
+    <dialog id="item-modal" class="item-dialog" aria-labelledby="modal-title">
+        <div class="dialog-box">
+            <div class="dialog-head">
                 <h2 id="modal-title"> Resource details</h2>
-                <button id="modal-close" class="modal-close" type="button"
+                <button id="modal-close" class="dialog-close" type="button"
                     aria-label="Close details dialog">&times;</button>
             </div>
-            <div id="modal-body" class="sb-modal-copy"></div>
+            <div id="modal-body" class="dialog-copy"></div>
         </div>
     </dialog>
 
     <footer class="site-footer">
-        <div class="sb-container footer-inner">
-            <nav class="social-row" aria-label="Social media links">
+        <div class="page-wrap footer-inner">
+            <nav class="social-links" aria-label="Social media links">
                 <a href="https://www.youtube.com" target="_blank" rel="noopener noreferrer"
                     aria-label="SOMBOOKS on YouTube">YT</a>
                 <a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer"

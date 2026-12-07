@@ -42,7 +42,7 @@
                 <span aria-hidden="true">&#9776;</span>
             </button>
         </div>
-        <nav id="primary-nav" class="primary-nav" aria-label="Main navigation">
+        <nav id="primary-nav" class="site-menu" aria-label="Main navigation">
             <ul>
                 <li><a href="index.html" data-nav="home">Home</a></li>
                 <li><a href="books.html" data-nav="books">Books &amp; Resources</a></li>
@@ -51,24 +51,24 @@
         </nav>
     </header>
 
-    <main id="main-content" class="sb-container">
+    <main id="main-content" class="page-wrap">
         <h1>Connect</h1>
 
-        <section class="panel" aria-labelledby="form-heading">
-            <h2 id="form-heading" class="panel-header">Reader &amp; Ministry Inquiry Form</h2>
-            <div class="panel-body">
+        <section class="info-box" aria-labelledby="form-heading">
+            <h2 id="form-heading" class="info-box-title">Reader &amp; Ministry Inquiry Form</h2>
+            <div class="info-box-body">
                 <form action="thankyou.html" method="get" class="connect-form">
-                    <div class="sb-field-group">
+                    <div class="field-wrap">
                         <label for="reader-name">Full Name <span aria-hidden="true">*</span></label>
                         <input id="reader-name" name="name" type="text" required autocomplete="name">
                     </div>
 
-                    <div class="sb-field-group">
+                    <div class="field-wrap">
                         <label for="reader-email">Email Address <span aria-hidden="true">*</span></label>
                         <input id="reader-email" name="email" type="email" required autocomplete="email">
                     </div>
 
-                    <div class="sb-field-group">
+                    <div class="field-wrap">
                         <label for="topic">Topic</label>
                         <select id="topic" name="topic">
                             <option value="Book Inquiry">Book Inquiry &amp; Reading</option>
@@ -78,31 +78,31 @@
                         </select>
                     </div>
 
-                    <fieldset class="sb-field-group">
+                    <fieldset class="field-wrap">
                         <legend>Preferred Channel</legend>
-                        <label class="inline-choice"><input type="radio" name="channel" value="Email" checked>
+                        <label class="choice-label"><input type="radio" name="channel" value="Email" checked>
                             Email</label>
-                        <label class="inline-choice"><input type="radio" name="channel" value="YouTube"> YouTube</label>
-                        <label class="inline-choice"><input type="radio" name="channel" value="Facebook">
+                        <label class="choice-label"><input type="radio" name="channel" value="YouTube"> YouTube</label>
+                        <label class="choice-label"><input type="radio" name="channel" value="Facebook">
                             Facebook</label>
-                        <label class="inline-choice"><input type="radio" name="channel" value="Instagram">
+                        <label class="choice-label"><input type="radio" name="channel" value="Instagram">
                             Instagram</label>
                     </fieldset>
 
-                    <div class="sb-field-group">
+                    <div class="field-wrap">
                         <label for="message">Message or Prayer / Study Note <span aria-hidden="true">*</span></label>
                         <textarea id="message" name="message" rows="5" required></textarea>
                     </div>
 
-                    <button type="submit" class="sb-btn sb-btn-primary">Send Message</button>
+                    <button type="submit" class="action-link action-link-primary">Send Message</button>
                 </form>
             </div>
         </section>
     </main>
 
     <footer class="site-footer">
-        <div class="sb-container footer-inner">
-            <nav class="social-row" aria-label="Social media links">
+        <div class="page-wrap footer-inner">
+            <nav class="social-links" aria-label="Social media links">
                 <a href="https://www.youtube.com" target="_blank" rel="noopener noreferrer"
                     aria-label="SOMBOOKS on YouTube">YT</a>
                 <a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer"

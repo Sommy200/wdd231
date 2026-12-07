@@ -74,7 +74,7 @@ a:focus-visible {
     top: 1rem;
 }
 
-.sb-container {
+.page-wrap {
     width: 100%;
     max-width: 1120px;
     margin: 0 auto;
@@ -147,22 +147,22 @@ h1 {
     background-color: #F4D5B8;
 }
 
-.primary-nav {
+.site-menu {
     display: none;
     background-color: #151E2A;
 }
 
-.primary-nav.is-open {
+.site-menu.is-open {
     display: block;
 }
 
-.primary-nav ul {
+.site-menu ul {
     list-style: none;
     margin: 0;
     padding: 0;
 }
 
-.primary-nav a {
+.site-menu a {
     display: block;
     padding: 0.85rem 1rem;
     color: var(--color-text-inverse);
@@ -171,27 +171,27 @@ h1 {
     border-top: 1px solid rgba(255, 255, 255, 0.12);
 }
 
-.primary-nav a:hover,
-.primary-nav a:focus-visible {
+.site-menu a:hover,
+.site-menu a:focus-visible {
     background-color: var(--color-accent);
     color: var(--color-text-inverse);
 }
 
-.primary-nav a.is-current {
+.site-menu a.is-current {
     background-color: var(--color-accent);
     color: var(--color-text-inverse);
     border-left: 4px solid #F4D5B8;
 }
 
 /* Panels & Buttons */
-.panel {
+.info-box {
     background-color: var(--color-surface);
     border: 1px solid var(--color-border);
     border-radius: var(--radius-md);
     overflow: hidden;
 }
 
-.panel-header {
+.info-box-title {
     background-color: var(--color-primary);
     color: var(--color-text-inverse);
     font-size: 1.15rem;
@@ -199,7 +199,7 @@ h1 {
     margin: 0;
 }
 
-.panel-body {
+.info-box-body {
     padding: 1.15rem;
 }
 
@@ -207,14 +207,14 @@ h1 {
     margin-top: 1.5rem;
 }
 
-.action-row {
+.action-group {
     display: flex;
     flex-wrap: wrap;
     gap: 0.75rem;
     margin-top: 1.1rem;
 }
 
-.sb-btn {
+.action-link {
     display: inline-flex;
     align-items: center;
     justify-content: center;
@@ -230,42 +230,42 @@ h1 {
     transition: background-color 0.2s ease, color 0.2s ease;
 }
 
-.sb-btn-primary {
+.action-link-primary {
     background-color: var(--color-accent);
     color: var(--color-text-inverse);
 }
 
-.sb-btn-primary:hover,
-.sb-btn-primary:focus-visible {
+.action-link-primary:hover,
+.action-link-primary:focus-visible {
     background-color: var(--color-primary);
     color: var(--color-text-inverse);
 }
 
-.sb-btn-secondary {
+.action-link-secondary {
     background-color: var(--color-primary);
     color: var(--color-text-inverse);
 }
 
-.sb-btn-secondary:hover,
-.sb-btn-secondary:focus-visible {
+.action-link-secondary:hover,
+.action-link-secondary:focus-visible {
     background-color: var(--color-accent);
     color: var(--color-text-inverse);
 }
 
-.sb-btn-outline {
+.action-link-outline {
     background-color: var(--color-surface);
     color: var(--color-primary);
     border-color: var(--color-primary);
 }
 
-.sb-btn-outline:hover,
-.sb-btn-outline:focus-visible {
+.action-link-outline:hover,
+.action-link-outline:focus-visible {
     background-color: var(--color-primary);
     color: var(--color-text-inverse);
 }
 
 /* Accessible Modal Dialog */
-.item-modal {
+.item-dialog {
     width: min(92vw, 560px);
     max-width: 100%;
     padding: 0;
@@ -275,15 +275,15 @@ h1 {
     color: var(--color-text);
 }
 
-.item-modal::backdrop {
+.item-dialog::backdrop {
     background-color: rgba(21, 30, 42, 0.7);
 }
 
-.sb-modal-box {
+.dialog-box {
     display: block;
 }
 
-.sb-modal-top {
+.dialog-head {
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -292,13 +292,13 @@ h1 {
     background-color: var(--color-primary);
 }
 
-.sb-modal-top h2 {
+.dialog-head h2 {
     color: var(--color-text-inverse);
     font-size: 1.2rem;
     margin: 0;
 }
 
-.modal-close {
+.dialog-close {
     width: 38px;
     height: 38px;
     border: 1px solid var(--color-text-inverse);
@@ -310,23 +310,23 @@ h1 {
     cursor: pointer;
 }
 
-.modal-close:hover,
-.modal-close:focus-visible {
+.dialog-close:hover,
+.dialog-close:focus-visible {
     background-color: var(--color-accent);
 }
 
-.sb-modal-copy {
+.dialog-copy {
     padding: 1.15rem;
 }
 
-.modal-meta {
+.dialog-meta {
     display: flex;
     flex-wrap: wrap;
     gap: 0.5rem;
     margin-bottom: 0.85rem;
 }
 
-.sb-badge {
+.tag-chip {
     display: inline-block;
     padding: 0.2rem 0.6rem;
     border-radius: var(--radius-sm);
@@ -365,14 +365,14 @@ h1 {
     color: var(--color-text-inverse);
 }
 
-.social-row {
+.social-links {
     display: flex;
     justify-content: center;
     gap: 0.75rem;
     margin-bottom: 0.85rem;
 }
 
-.social-row a {
+.social-links a {
     display: inline-flex;
     align-items: center;
     justify-content: center;
@@ -386,8 +386,8 @@ h1 {
     font-size: 0.9rem;
 }
 
-.social-row a:hover,
-.social-row a:focus-visible {
+.social-links a:hover,
+.social-links a:focus-visible {
     background-color: var(--color-surface);
     color: var(--color-primary);
 }
@@ -402,23 +402,23 @@ h1 {
         display: none;
     }
 
-    .primary-nav {
+    .site-menu {
         display: block;
     }
 
-    .primary-nav ul {
+    .site-menu ul {
         display: flex;
         max-width: 1120px;
         margin: 0 auto;
     }
 
-    .primary-nav a {
+    .site-menu a {
         padding: 0.75rem 1.25rem;
         border-top: none;
         border-right: 1px solid rgba(255, 255, 255, 0.12);
     }
 
-    .primary-nav a.is-current {
+    .site-menu a.is-current {
         border-left: none;
         border-bottom: 3px solid #F4D5B8;
     }
