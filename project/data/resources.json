@@ -9,6 +9,7 @@
             "theme": "Sexual purity",
             "summary": "A practical spiritual Christian book offering a biblical pathway to freedom from sexual sin.",
             "channelOrAccess": "SOMBOOKS Catalog",
+            "selarUrl": "https://selar.com/e77v12",
             "image": "images/broken.jpg",
             "alt": "Book cover graphic for Broken"
         },
@@ -20,6 +21,7 @@
             "theme": "Truth",
             "summary": "Scripture vs. Sphere is a bold, eye-opening exploration that challenges the globe narrative using nothing but the Bible itself, logic, and plain observation.",
             "channelOrAccess": "SOMBOOKS Catalog",
+            "selarUrl": "https://selar.com/01y063013g",
             "image": "images/scripture.jpg",
             "alt": "Book cover graphic for Scripture Vs Sphere"
         },
@@ -31,6 +33,7 @@
             "theme": "Prayer & Devotion",
             "summary": "A 30-day devotional companion designed to build steady morning prayer and reflection habits.",
             "channelOrAccess": "Reader Study Edition",
+            "selarUrl": "https://selar.com/01y063013g",
             "image": "images/morning_devotional.jpg",
             "alt": "Devotional cover for Morning Watch"
         },
@@ -42,6 +45,7 @@
             "theme": "End times",
             "summary": "A bold, Spirit-led invitation to question what you've inherited, strip away tradition, and rediscover the rapture through God's Word—not fear, denomination, or debate.",
             "channelOrAccess": "SOMBOOKS Catalog",
+            "selarUrl": "https://selar.com/172652",
             "image": "images/taken.jpg",
             "alt": "Book cover graphic for taken"
         },
@@ -53,6 +57,7 @@
             "theme": "Faith & Endurance",
             "summary": "Video teaching session unpacking core themes from SOMBOOKS spiritual writings for everyday believers.",
             "channelOrAccess": "YouTube Channel",
+            "selarUrl": "https://youtu.be/9PlJoNHTzFg?si=jVFLbyK6IModv71V",
             "image": "images/rapture.jpg",
             "alt": "YouTube teaching thumbnail for Standing Firm in Faith"
         },
@@ -64,6 +69,7 @@
             "theme": "Spiritual Growth",
             "summary": "Guided reflection questions and scripture prompts for personal study or small group discussion.",
             "channelOrAccess": "Study Series",
+            "selarUrl": "https://selar.com/172652",
             "image": "images/renewed_mind.jpg",
             "alt": "Study workbook cover for Renewed Mind"
         },
@@ -75,6 +81,7 @@
             "theme": "Peace & Comfort",
             "summary": "Offers calm, scripture-rooted reflections for readers navigating grief, change, or uncertainty.",
             "channelOrAccess": "SOMBOOKS Catalog",
+            "selarUrl": "https://selar.com/172652",
             "image": "images/light.jpg",
             "alt": "Book cover graphic for Light in the Valley"
         },
@@ -86,6 +93,7 @@
             "theme": " Mystery",
             "summary": "In this full biblical documentary, we explore the profound mystery hidden in Psalm 82",
             "channelOrAccess": "YouTube Channel",
+            "selarUrl": "https://youtu.be/pWYrO_fQSBs?si=iHSziOziDhsAoAp_",
             "image": "images/elohim.jpg",
             "alt": "Youtube mystery thumbnail graphic"
         },
@@ -97,6 +105,7 @@
             "theme": "Sexual purity",
             "summary": "In this powerful  Christian documentary, we uncover the spiritual reality behind pornography and masturbation — revealing how these hidden sins don’t just affect the body, but the soul.",
             "channelOrAccess": "YouTube Channel",
+            "selarUrl": "https://youtu.be/9PlJoNHTzFg?si=7MGebr9JWzPluo30",
             "image": "images/sexualsin.jpg",
             "alt": " Sexual purity documentary series"
         },
@@ -108,6 +117,7 @@
             "theme": "Purpose & Calling",
             "summary": "Connects Christian faith with honest work, leadership, and faithful stewardship in daily life.",
             "channelOrAccess": "SOMBOOKS Catalog",
+            "selarUrl": "https://selar.com/172652",
             "image": "images/steward.jpg",
             "alt": "Book cover graphic for Called to Steward"
         },
@@ -119,6 +129,7 @@
             "theme": "Documentary",
             "summary": " What Does the Bible Say About the Shape of the Earth?",
             "channelOrAccess": "YouTube Channel",
+            "selarUrl": "https://youtu.be/geJagaEBw3g?si=2vdb2eZ0YqDIRBgK",
             "image": "images/youtube-one.webp",
             "alt": "YouTube Q&A thumbnail for Behind the Writing Journey"
         },
@@ -130,6 +141,7 @@
             "theme": "Prayer & Devotion",
             "summary": "A three-week gratitude journal and devotional guide focused on thankfulness in every season.",
             "channelOrAccess": "Reader Study Edition",
+            "selarUrl": "https://selar.com/172652",
             "image": "images/praise.jpg",
             "alt": "Devotional guide cover for 21 Days of Gratitude and Praise"
         },
@@ -141,6 +153,7 @@
             "theme": "Faith & Endurance",
             "summary": "Practical biblical steps for replacing anxiety and fear with steady trust in God.",
             "channelOrAccess": "SOMBOOKS Catalog",
+            "selarUrl": "https://selar.com/172652",
             "image": "images/overcome.jpg",
             "alt": "Book cover graphic for Overcoming Fear With Truth"
         },
@@ -152,6 +165,7 @@
             "theme": "Bible story",
             "summary": " In this cinematic retelling of the story of Jonah, we explore one of the most misunderstood and yet profoundly transformative moments in Scripture. ",
             "channelOrAccess": "YouTube Channel",
+            "selarUrl": "https://youtu.be/vbpKSCV5Sac?si=21KpYt4YJPD3DgeS",
             "image": "images/jonah.webp",
             "alt": "youtube thumbmail graphic for Reader Reflections and Book Club Prompts"
         },
@@ -163,7 +177,8 @@
             "theme": "Spiritual Discernment",
             "summary": "Structured study notes helping readers apply wisdom principles to relationships and decisions.",
             "channelOrAccess": "Study Series",
-            "image": "images/guide-wisdom.webp",
+            "selarUrl": "https://selar.com/172652",
+            "image": "images/wisdom.jpg",
             "alt": "Study workbook cover for Walking in Wisdom"
         },
         {
@@ -174,7 +189,8 @@
             "theme": "Peace & Comfort",
             "summary": "A restorative book encouraging believers to find spiritual strength and rest in Christ.",
             "channelOrAccess": "SOMBOOKS Catalog",
-            "image": "images/book-abiding.webp",
+            "selarUrl": "https://selar.com/172652",
+            "image": "images/abide.jpg",
             "alt": "Book cover graphic for Abiding in Christ"
         }
     ]

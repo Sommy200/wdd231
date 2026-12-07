@@ -12,6 +12,10 @@ function filterItems(items, activeFilter, savedIds) {
 }
 
 function buildCardMarkup(item, isSaved) {
+    const selarActionMarkup = item.selarUrl
+        ? `<a href="${item.selarUrl}" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Get on Selar</a>`
+        : "";
+
     return `
         <article class="resource-card" data-id="${item.id}">
             <img
@@ -32,6 +36,7 @@ function buildCardMarkup(item, isSaved) {
                 <button type="button" class="btn btn-primary details-btn" data-id="${item.id}">
                     Details
                 </button>
+                ${selarActionMarkup}
                 <button
                     type="button"
                     class="btn btn-outline save-btn"

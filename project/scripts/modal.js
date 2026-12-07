@@ -40,6 +40,10 @@ export function openItemModal(item, isSaved, onToggleSave, triggerEl) {
     lastTriggerElement = triggerEl || document.activeElement;
     titleEl.textContent = item.title;
 
+    const modalSelarLink = item.selarUrl
+        ? `<a href="${item.selarUrl}" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Open on Selar</a>`
+        : "";
+
     bodyEl.innerHTML = `
         <img src="${item.image}" alt="${item.alt}" class="resource-thumb" width="480" height="300" loading="lazy">
         <div class="modal-meta">
@@ -53,6 +57,7 @@ export function openItemModal(item, isSaved, onToggleSave, triggerEl) {
             <button type="button" id="modal-save-btn" class="btn btn-primary">
                 ${isSaved ? "Remove from Saved" : "Save Resource"}
             </button>
+            ${modalSelarLink}
             <button type="button" id="modal-done-btn" class="btn btn-outline">Close</button>
         </div>
     `;
