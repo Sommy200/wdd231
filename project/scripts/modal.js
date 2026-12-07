@@ -47,18 +47,18 @@ export function openItemModal(item, isSaved, onToggleSave, triggerEl) {
     bodyEl.innerHTML = `
         <img src="${item.image}" alt="${item.alt}" class="resource-thumb" width="480" height="300" loading="lazy">
         <div class="modal-meta">
-            <span class="badge">${item.category}</span>
-            <span class="badge">${item.format}</span>
-            <span class="badge">${item.theme}</span>
-            <span class="badge">${item.channelOrAccess}</span>
+            <span class="sb-badge">${item.category}</span>
+            <span class="sb-badge">${item.format}</span>
+            <span class="sb-badge">${item.theme}</span>
+            <span class="sb-badge">${item.channelOrAccess}</span>
         </div>
         <p>${item.summary}</p>
         <div class="action-row">
-            <button type="button" id="modal-save-btn" class="btn btn-primary">
+            <button type="button" id="modal-save-btn" class="sb-btn sb-btn-primary">
                 ${isSaved ? "Remove from Saved" : "Save Resource"}
             </button>
             ${modalSelarLink}
-            <button type="button" id="modal-done-btn" class="btn btn-outline">Close</button>
+            <button type="button" id="modal-done-btn" class="sb-btn sb-btn-outline">Close</button>
         </div>
     `;
 

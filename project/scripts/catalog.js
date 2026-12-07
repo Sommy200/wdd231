@@ -33,13 +33,13 @@ function buildCardMarkup(item, isSaved) {
                 <p class="resource-summary">${item.summary}</p>
             </div>
             <div class="card-actions">
-                <button type="button" class="btn btn-primary details-btn" data-id="${item.id}">
+                <button type="button" class="sb-btn sb-btn-primary details-btn" data-id="${item.id}">
                     Details
                 </button>
                 ${selarActionMarkup}
                 <button
                     type="button"
-                    class="btn btn-outline save-btn"
+                    class="sb-btn sb-btn-outline save-btn"
                     data-id="${item.id}"
                     aria-pressed="${String(isSaved)}"
                 >
@@ -61,7 +61,7 @@ export function renderCatalog({ items, gridSelector, statusSelector, limit = nul
     let activeFilter = persistFilter ? getSavedFilter("all") : "all";
     let savedIds = getSavedIds();
 
-    const filterButtons = document.querySelectorAll(".filter-btn[data-filter]");
+    const filterButtons = document.querySelectorAll(".filter-sb-btn[data-filter]");
 
     const syncFilterButtons = () => {
         filterButtons.forEach((btn) => {
