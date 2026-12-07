@@ -230,36 +230,36 @@ h1 {
     transition: background-color 0.2s ease, color 0.2s ease;
 }
 
-.sb-sb-btn-primary {
+.sb-btn-primary {
     background-color: var(--color-accent);
     color: var(--color-text-inverse);
 }
 
-.sb-sb-btn-primary:hover,
-.sb-sb-btn-primary:focus-visible {
+.sb-btn-primary:hover,
+.sb-btn-primary:focus-visible {
     background-color: var(--color-primary);
     color: var(--color-text-inverse);
 }
 
-.sb-sb-btn-secondary {
+.sb-btn-secondary {
     background-color: var(--color-primary);
     color: var(--color-text-inverse);
 }
 
-.sb-sb-btn-secondary:hover,
-.sb-sb-btn-secondary:focus-visible {
+.sb-btn-secondary:hover,
+.sb-btn-secondary:focus-visible {
     background-color: var(--color-accent);
     color: var(--color-text-inverse);
 }
 
-.sb-sb-btn-outline {
+.sb-btn-outline {
     background-color: var(--color-surface);
     color: var(--color-primary);
     border-color: var(--color-primary);
 }
 
-.sb-sb-btn-outline:hover,
-.sb-sb-btn-outline:focus-visible {
+.sb-btn-outline:hover,
+.sb-btn-outline:focus-visible {
     background-color: var(--color-primary);
     color: var(--color-text-inverse);
 }
